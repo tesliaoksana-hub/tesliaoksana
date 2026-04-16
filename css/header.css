@@ -1,44 +1,53 @@
-header, section, footer {  /* що б бачити блоки*/
-  border: 2px solid black;
+header {    
+  background-image: url('../img/cat.jpg');
+  background-position: bottom center;
+  background-repeat: no-repeat;
+  background-size: cover;
+  position: relative;
 }
 
-header {
-    
+header .inside {
   min-height: 100vh;
-  background: url('../img/cat.jpg') center 80% / cover no-repeat;
-  position: relative;
+  display: flex;
+  justify-content: flex-start;
+  align-items: center;
+  /* flex: 1; */
+}
+
+header h1 {
+  font-size: 24vw;
+  color: #FFD900;
+  font-weight: 900;
+  margin: 0;
+  padding: 0;
+}
+
+#s1 .inside {
+  min-height: 100vh;
   display: flex;
   flex-direction: column;
   justify-content: space-between;
 }
 
-.nav {
-  font-family: "Open Sans", sans-serif;
-  display: flex;
-  gap: 48px;
-  color: #FFD900;
-  font-weight: bold;
-  padding-top: 76px;
-  padding-left: 162px;
-}
-
-.hero {
-  width: 100%;
-  display: flex;
-  align-items: center;
-  justify-content: flex-start;
-  flex: 1;
-  padding-left: 162px;
-}
-
-.hero h1 {
-  font-size: 350px;
-  color: #FFD900;
+#s1 h2 {
+  font-size: 6vw;
+  color: #27170A;
   font-weight: 900;
-  line-height: 1;
+  margin: 0;
+  padding: 0;
 }
 
-@media screen and (max-width: 680px) {
+#s1 p {
+  font-size: 2vw;
+  color: #27170A;
+  font-weight: 700;
+  margin: 0;
+  padding: 0;
+  
+   
+}
+
+/*@media screen and (max-width: 680px) {
 
   .nav {
     flex-direction: column;

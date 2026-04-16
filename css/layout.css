@@ -9,7 +9,7 @@
     --btn-color-02: #c00;  /* колір кнопок інверсія */
     --mob-padding: 20px;     /* відступи до контенту на мобільному */
     --ipad-padding: 50px;    /* відступи до контенту на планшеті*/
-    --max-width: 1380px;     /* обмеження ширини контенту для desktop*/
+    --max-width: 1600px;     /* обмеження ширини контенту для desktop*/
     --ver-desk-pad: 50px;    /* Відступи по вертикалі у секціях desktop */
     --ver-mob-pad: 25px;      /* відступи по вертикалі у секція desktop */
 }
@@ -17,7 +17,7 @@
 html, body {
   background: var(--bg-color-01); 
   color: var(--txt-primarily-color);
-  font-family: "Jost", sans-serif;
+  font-family: "Open Sans", sans-serif;
   font-optical-sizing: auto;
   font-weight: 400;
   font-style: normal;
@@ -27,7 +27,7 @@ html, body {
 }
 
 h1, h2, h3, h4, h5, h6{
-  font-family: "Jost", "Open Sans";
+  font-family: "Jost", sans-serif;
   font-weight: 350;
   font-style: italic;
   margin-bottom: 1em;
