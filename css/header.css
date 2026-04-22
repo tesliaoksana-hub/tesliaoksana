@@ -1,6 +1,6 @@
 header {    
   background-image: url('../img/cat.jpg');
-  background-position: bottom center;
+  background-position: bottom 1% center;
   background-repeat: no-repeat;
   background-size: cover;
   position: relative;
@@ -43,10 +43,78 @@ header h1 {
   font-weight: 700;
   margin: 0;
   padding: 0;
-  
+  width: 550pt;
    
 }
 
+#s2 .inside {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  flex-wrap: wrap;
+
+}
+
+#s2 h3 {
+  font-size: 4vw;
+  color: #27170A;
+  font-weight: 900;
+  margin: 0;
+  padding: 0;
+}
+
+#s2 P {
+  font-size: 2.5vw;
+  color: #27170A;
+  font-weight: 700;
+  margin: 0;
+  padding: 0;
+   
+}
+
+#s3 .inside {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  text-align: center;
+  align-content: center;
+  align-items: center;
+  justify-content: space-between;
+}
+
+#s3 h3 {
+  font-size: 4vw;
+  color: #27170A;
+  font-weight: 900;
+  margin: 0;
+  padding: 0;
+}
+
+#s3 P {
+  font-size: 2vw;
+  color: #27170A;
+  font-weight: 700;
+  margin: 0;
+  padding: 0;
+  width: 580pt;
+   
+}
+
+#s3 button {
+  background-color: #27170A;
+  height: 168px;
+  width: 991px;
+  margin: 0;
+  padding: 0;
+  border-radius: 999px;
+  color: aliceblue;
+  font-size: 4vw;
+  font-weight: 900;
+  margin: 0;
+  padding: 0;
+   
+}
 /*@media screen and (max-width: 680px) {
 
   .nav {
