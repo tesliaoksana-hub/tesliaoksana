@@ -1,13 +1,72 @@
-header {    
-  background-image: url('../img/cat.jpg');
-  background-position: bottom 1% center;
+header {
+  background-image: url('../img/catai1.png');
+  background-position: bottom 1% right 100%;
   background-repeat: no-repeat;
-  background-size: cover;
+  background-size: 110%;
   position: relative;
+
+
+
+  overflow: hidden; /* Щоб хвилі не вилазили за межі екрану по боках */
+  
+}
+
+/* Контейнер для хвиль */
+.ocean {
+  height: 20px; /* Глибина жовтої основи під хвилями (можна трохи збільшити, якщо треба) */
+  width: 100%;
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  background: #FFD900; /* Колір жовтої основи під хвилями */
+}
+
+/* Загальні стилі для вбудованих SVG-хвиль */
+.wave {
+  position: absolute;
+  top: -198px; /* Виштовхуємо гребінь хвилі над лінією океану (оскільки вигин більший) */
+  left: 0;
+  width: 200%; /* Велика ширина для анімації */
+  height: 200px; /* Висота самої хвилі */
+  transform: translate3d(0, 0, 0);
+}
+
+/* Перша хвиля (дальня) */
+.wave:nth-of-type(1) {
+  opacity: 0.5; /* Робимо напівпрозорою для об'єму */
+  animation: wave-move-large 12s cubic-bezier(0.36, 0.45, 0.63, 0.53) infinite;
+}
+
+/* Друга хвиля (ближня) */
+.wave:nth-of-type(2) {
+  top: -178px; /* Трохи зміщуємо по висоті */
+  /* Рухається з іншою швидкістю та погойдується */
+  animation: wave-move-large 8s cubic-bezier(0.36, 0.45, 0.63, 0.53) -1.25s infinite, swell-large 6s ease -1.25s infinite;
+  opacity: 1;
+}
+
+/* Оновлена анімація бічного руху для великих вигинів */
+@keyframes wave-move-large {
+  0% {
+    transform: translate3d(0, 0, 0);
+  }
+  100% {
+    transform: translate3d(-50%, 0, 0); /* Рухаємо на 50% від ширини, щоб зациклити */
+  }
+}
+
+/* Оновлена анімація погойдування вгору-вниз */
+@keyframes swell-large {
+  0%, 100% {
+    transform: translate3d(-50%, -15px, 0);
+  }
+  50% {
+    transform: translate3d(-50%, 15px, 0);
+  }
 }
 
 header .inside {
-  min-height: 100vh;
+  min-height: 120vh;
   display: flex;
   justify-content: flex-start;
   align-items: center;
@@ -15,107 +74,14 @@ header .inside {
 }
 
 header h1 {
-  font-size: 24vw;
+  font-size: 22vw;
   color: #FFD900;
   font-weight: 900;
   margin: 0;
   padding: 0;
 }
 
-#s1 .inside {
-  min-height: 100vh;
-  display: flex;
-  flex-direction: column;
-  justify-content: space-between;
-}
-
-#s1 h2 {
-  font-size: 6vw;
-  color: #27170A;
-  font-weight: 900;
-  margin: 0;
-  padding: 0;
-}
-
-#s1 p {
-  font-size: 2vw;
-  color: #27170A;
-  font-weight: 700;
-  margin: 0;
-  padding: 0;
-  width: 550pt;
-   
-}
-
-#s2 .inside {
-  min-height: 100vh;
-  display: flex;
-  flex-direction: column;
-  justify-content: space-between;
-  flex-wrap: wrap;
-
-}
-
-#s2 h3 {
-  font-size: 4vw;
-  color: #27170A;
-  font-weight: 900;
-  margin: 0;
-  padding: 0;
-}
-
-#s2 P {
-  font-size: 2.5vw;
-  color: #27170A;
-  font-weight: 700;
-  margin: 0;
-  padding: 0;
-   
-}
-
-#s3 .inside {
-  min-height: 100vh;
-  display: flex;
-  flex-direction: column;
-  text-align: center;
-  align-content: center;
-  align-items: center;
-  justify-content: space-between;
-}
-
-#s3 h3 {
-  font-size: 4vw;
-  color: #27170A;
-  font-weight: 900;
-  margin: 0;
-  padding: 0;
-}
-
-#s3 P {
-  font-size: 2vw;
-  color: #27170A;
-  font-weight: 700;
-  margin: 0;
-  padding: 0;
-  width: 580pt;
-   
-}
-
-#s3 button {
-  background-color: #27170A;
-  height: 168px;
-  width: 991px;
-  margin: 0;
-  padding: 0;
-  border-radius: 999px;
-  color: aliceblue;
-  font-size: 4vw;
-  font-weight: 900;
-  margin: 0;
-  padding: 0;
-   
-}
-/*@media screen and (max-width: 680px) {
+@media screen and (max-width: 680px) {
 
   .nav {
     flex-direction: column;
@@ -123,3 +89,5 @@ header h1 {
   }
   
 }
+
+

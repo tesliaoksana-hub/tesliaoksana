@@ -2,20 +2,23 @@
     --txt-primarily-color: #27170A; /* колір основного тексту */
     --txt-color-02: #8d1e1e;  /* колір основного тексту інверсія поки*/
     --bg-color-01: #FFD900;   /* колір фону 1 */
-    --bg-color-02: #27170A;   /* колір фону  */
+    --bg-color-02: #27170A;
+    --bg-color-03: #472a13;   /* колір фону  */
     --lnk-color-01: #900;  /* колір покликань */
     --lnk-color-02: #c00;  /* колір покликань hover*/
     --btn-color-01: #231409;  /* колір кнопок 1 */
     --btn-color-02: #c00;  /* колір кнопок інверсія */
     --mob-padding: 20px;     /* відступи до контенту на мобільному */
     --ipad-padding: 50px;    /* відступи до контенту на планшеті*/
-    --max-width: 1600px;     /* обмеження ширини контенту для desktop*/
+    --max-width: 1440px;     /* обмеження ширини контенту для desktop*/
     --ver-desk-pad: 50px;    /* Відступи по вертикалі у секціях desktop */
     --ver-mob-pad: 25px;      /* відступи по вертикалі у секція desktop */
 }
 
 html, body {
-  background: var(--bg-color-01); 
+  background-color: var(--bg-color-01);
+  /*background-image: url(../img/noise.png);*/
+  /* background-blend-mode: multiply;  */
   color: var(--txt-primarily-color);
   font-family: "Open Sans", sans-serif;
   font-optical-sizing: auto;
@@ -24,12 +27,14 @@ html, body {
   font-size: 18px;
   line-height: 1.6;
   color: var(--txt-primarily-color);
+  scroll-behavior: smooth;
 }
 
-h1, h2, h3, h4, h5, h6{
+h1, h2, h3, h4, h5, h6 {
   font-family: "Jost", sans-serif;
-  font-weight: 350;
-  font-style: black;
+  font-optical-sizing: auto;
+  font-weight: 900;
+  font-style: normal;
   margin-bottom: 1em;
 }
 

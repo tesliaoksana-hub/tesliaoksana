@@ -1,0 +1,93 @@
+#s3 {
+  padding-top: 3rem;
+}
+
+#s3 .inside {
+  min-height: calc(100vh - 3rem);
+  display: flex;
+  flex-direction: column;
+  text-align: center;
+  align-content: center;
+  align-items: center;
+  justify-content: space-between;
+}
+
+#s3 .hidden {
+  visibility: hidden;
+  width:0;
+  height: 0;
+  opacity: 0;
+  transition: all .5s ease; 
+}
+
+#s3 .hidden div {
+  text-align: center;
+  margin-left: auto;
+  margin-right: auto;
+  width: 40%;
+}
+
+#s3 .hidden div img {
+  display: block;
+  max-width: 100%;
+  width:100%;
+  margin: auto;
+}
+
+#s3 .visible {
+  visibility: visible;
+  width:auto;
+  height: auto;
+  opacity: 1;
+  transition: all .5s ease;
+}
+
+#s3 h3 {
+  font-size: 3.5rem;
+  text-transform: uppercase;
+  color: #27170A;
+  font-weight: 900;
+  margin: 0;
+  padding: 0;
+}
+
+#s3 p {
+  font-size: 1.75rem;
+  line-height: 1.2;
+  color: #27170A;
+  font-weight: 700;
+  margin: 0;
+  padding: 0;
+  width: 580pt;
+   
+}
+
+#s3 button {
+  background-color: #27170A;
+  height: 120px;
+  width: 910px;
+  margin: 0;
+  padding: 0;
+  border-radius: 999px;
+  color: aliceblue;
+  font-size: 4vw;
+  font-weight: 900;
+  margin: 0;
+  padding: 0;
+  border: none;
+  cursor: pointer;
+  transition: all 0.2s ease;
+  margin-bottom: 40px;
+  button-transform: uppercase;
+
+}
+
+#s3 button:hover {
+  background-color:#472a13 ;
+  color: #FFD900;
+
+}
+
+#s3 button:active {
+  transform: scale(0.95);
+}

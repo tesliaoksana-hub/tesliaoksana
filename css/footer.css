@@ -1,0 +1,105 @@
+footer {
+    background-color: #FFD900;
+    padding: 2em 0;
+    box-sizing: border-box;
+}
+
+footer .inside {
+     display: block;
+}
+
+.contact-box {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+/* Ліва частина */
+.contact-info {
+    width: 35%;
+}
+
+/* ВИПРАВЛЕНО: замість #s3 h3 пишемо footer h3 */
+footer h3 {
+    font-size: 4vw;
+    font-weight: 900;
+    color: #27170A;
+    margin: 0 0 20px 0;
+    text-transform: uppercase;
+}
+
+.description {
+    font-size: 1.35rem;
+    line-height: 1.2;
+    color: #27170A;
+    max-width: 500px;
+    margin-bottom: 40px;
+}
+
+.socials-box {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-end;
+}
+
+.socials {
+    display: flex;
+    gap: 20px;
+    align-items: center;
+}
+
+.socials a {
+    color: #27170A;
+    text-decoration: none;
+    font-weight: 700;
+}
+
+.socials a:hover {
+    color: #ffffff;
+}
+
+.socials a:active {
+    transform: scale(0.95);
+}
+
+
+.legal p {
+    font-size: 0.8rem;
+    color: #27170A;
+    line-height: 1.2;
+    opacity: 0.8;
+}
+
+
+/* Форма */
+.contact-form {
+    background-color: #2b1a0e;
+    border-radius: 40px;
+    padding: 60px 50px;
+    width: 450px;
+    box-sizing: border-box;
+}
+
+.form-group {
+    margin-bottom: 30px;
+}
+
+.form-group label {
+    display: block;
+    color: #ffffff;
+    font-size: 1.5rem;
+    font-weight: 700;
+    margin-bottom: 15px;
+}
+
+.form-group input, 
+.form-group textarea {
+    width: 100%;
+    background: transparent;
+    border: none;
+    border-bottom: 1px solid #FFD900;
+    color: #fff;
+    padding: 10px 0;
+    outline: none;
+    font-size: 1rem;
+}

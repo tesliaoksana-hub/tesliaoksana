@@ -1,69 +1,191 @@
 <!DOCTYPE html>
 <html lang="uk">
+
 <head>
     <meta charset="UTF-8">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Jost:ital,wght@0,100..900;1,100..900&family=Open+Sans:ital,wght@0,300..800;1,300..800&display=swap" rel="stylesheet">
+    <link
+        href="https://fonts.googleapis.com/css2?family=Jost:ital,wght@0,100..900;1,100..900&family=Open+Sans:ital,wght@0,300..800;1,300..800&display=swap"
+        rel="stylesheet">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Meme</title>
-    
+
     <link rel="stylesheet" href="css/normalize.css">
     <link rel="stylesheet" href="css/layout.css">
     <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/nav.css">
+    <link rel="stylesheet" href="css/burger.css">
     <link rel="stylesheet" href="css/header.css">
-    
+    <link rel="stylesheet" href="css/s1.css">
+    <link rel="stylesheet" href="css/s2.css">
+    <link rel="stylesheet" href="css/s3.css">
+    <link rel="stylesheet" href="css/footer.css">
 </head>
+
 <body id="top">
     <nav>
-        <!-- <div class="nav">
-            <div class="col">Про слово</div>
-            <div class="col">Створити</div>
-            <div class="col">Приклади</div>
-        </div> -->
+        <div class="navbar ">
+            <div class="navigation">
+                <button class="nav-icon">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </button>
+                <ul class="level_1">
+                    <li><a href="#s1" class="nav-link">Про слово</a></li>
+                    <li><a href="#s2" class="nav-link">Приклади</a></li>
+                    <li><a href="#s3" class="nav-link">Створити</a></li>
+                    <li><a href="#top" class="nav-link">Вгору</a></li>
+                </ul>
+            </div>
+        </div>
     </nav>
     <header>
         <div class="inside">
             <h1>МУД</h1>
-        </div>
+            <div class="ocean">
+                <svg class="wave" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 200" preserveAspectRatio="none">
+                    <path d="M0,80 C150,180 350,20 500,80 C650,180 800,20 1000,80 L1000,200 L0,200 Z" fill="#FFD900" />
+                </svg>
+                <svg class="wave" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 200" preserveAspectRatio="none">
+                    <path d="M0,80 C150,180 350,20 500,80 C650,180 800,20 1000,80 L1000,200 L0,200 Z" fill="#FFD900" />
+                </svg>
+            </div>
     </header>
     <section id="s1">
         <div class="inside">
-            <h2>ЩО ТАКЕ "МУД"?</h2>
-            <p>«Муд» (від англ. mood) — це стильне сленгове слово, яким описують настрій, атмосферу або відчуття. У соцмережах ним позначають моменти, фото чи музику, що викликають конкретні емоції. </p>
-
+            <h2>Що таке «муд»?</h2>
+            <div class="img-box">
+                <img src="img/rabbit.svg">
+            </div>
+            <h3>
+                «Муд» (від англ. mood)&nbsp;— це стильне сленгове слово, яким описують настрій, атмосферу або відчуття.
+                У
+                соцмережах ним позначають моменти, фото чи музику, що викликають конкретні емоції.
+            </h3>
         </div>
     </section>
     <section id="s2">
         <div class="inside">
             <h3>ЯК ВИКОРИСТОВУЮТЬ "МУД"?</h3>
-            <p><img src="img/eat bear.svg"></p>
-            <p><img src="img/smile bear.svg"></p>
-            <p><img src="img/cry bear.svg"></p>
-            <p><img src="img/shy bear.svg"></p>
-            <P>Фото з кавою на підвіконні — 
-               осінній муд</P>
-               <P>Кіт у коробці —
-               комфортний муд</P>
-               <P>Пісня з дитинства — 
-               ностальгічний муд</P>
-               <P>Тепле сонце на обличчі —
-               сонячний муд</P>
+            <div class="row">
+                <img src="img/eat bear.svg">
+                <p>Фото з кавою на підвіконні —
+                    осінній муд</P>
+            </div>
+            <div class="row"><img src="img/smile bear.svg">
+                <P>Кіт у коробці &nbsp;—
+                    комфортний муд</P>
+            </div>
+            <div class="row"><img src="img/cry bear.svg">
+                <P>Пісня з дитинства&nbsp;—
+                    ностальгічний муд</P>
+            </div>
+            <div class="row"><img src="img/shy bear.svg">
+                <P>Тепле сонце на обличчі&nbsp;—
+                    сонячний муд</P>
+            </div>
         </div>
     </section>
     <section id="s3">
         <div class="inside">
             <h3>ХОЧЕШ ВИЗНАЧИТИ СВІЙ МУД?</h3>
-            <p><img src="img/sad boy.svg"></p>
-            <p>ОПИШИ СВІЙ СТАН - І МИ ПЕРЕТВОРИМО ЙОГО НА СТИЛЬНИЙ, АТМОСФЕРНИЙ МУД</p>
-             <button>ПОЧАТИ</button>
+            <div class="pre">
+                <p><img id="mood-img" src="img/sad boy.svg"></p>
+                <p>ОПИШИ СВІЙ СТАН&nbsp;— І&nbsp;МИ ПЕРЕТВОРИМО ЙОГО НА СТИЛЬНИЙ, АТМОСФЕРНИЙ МУД</p>
+            </div>
+            <div class="mood">
+                <div class="hidden">
+                    <div><img id="mood-img" src="img/cry bear.svg"></div>
+                    <p>Сьогодні ти ведмедик, який не хоче мити посуд</p>
+                </div>
+                <div class="hidden">
+                    <div><img id="mood-img" src="img/hehe.svg"></div>
+                    <p>Мультизадачність - це саме те, на що ти сьогодні налаштован</p>
+                </div>
+                <div class="hidden">
+                    <div><img id="mood-img" src="img/shy bear.svg"></div>
+                    <p>Сьогодні ти принцеса дісней</p>
+                </div>
+                <div class="hidden">
+                    <div><img id="mood-img" src="img/eat bear.svg"></div>
+                    <p>Твоє ненажерство досягло одного з гріхів світу</p>
+                </div><div class="hidden">
+                    <div><img id="mood-img" src="img/rawen.svg"></div>
+                    <p>Ти нарешті налаштувався поставити цей всесвіт на коліна</p>
+                </div>
+            </div>
+            <!-- Додали id="start-btn" для кнопки -->
+            <button id="start-btn">ПОЧАТИ</button>
         </div>
     </section>
     <footer>
         <div class="inside">
+            <div class="contact-box">
+                <div class="contact-info">
+                    <h3>Зв’яжіться з нами</h3>
+                    <h4 class="description">Опишіть вашу проблему в формі, і&nbsp;ми дамо вам відповідь якомога швидше.
+                    </h4>
+                </div>
+                <div class="contact-form">
+                    <div class="form-group">
+                        <label>Email</label>
+                        <input type="email" placeholder="Enter your email">
+                    </div>
 
+                    <div class="form-group">
+                        <label>Number</label>
+                        <input type="text" placeholder="Enter your number">
+                    </div>
+
+                    <div class="form-group">
+                        <label>Description of the problem</label>
+                        <textarea placeholder="Enter your problem"></textarea>
+                    </div>
+                </div>
+            </div>
+            <div class="socials-box">
+                <div class="legal">
+                    <p>&copy 2026 All Rights Reserved.<br>
+                        Terms & Conditions<br>
+                        Warranty Policy</p>
+                </div>
+                <div class="socials">
+                    <a href="https://www.behance.net/1154e610">Behance</a>
+                    <a href="https://www.instagram.com/_oksana_teslia_?igsh=MWZxZGFuMzZsZ2ZkcQ==">Instagram</a>
+                    <a href="https://www.linkedin.com/feed/">Linkedin</a>
+                </div>
+            </div>
         </div>
     </footer>
+    <script src="js/nav.js"></script>
+    <script src="js/mood.js"></script>
+    <script>
+        const startButton = document.getElementById('start-btn');
+        const moodImage = document.getElementById('mood-img');
+
+        // ОНОВЛЕНО: Тепер початкова картинка — це чашка
+        const defaultImage = 'img/sad boy.svg';       /* Картинка за замовчуванням */
+        const pressedImage = 'img/cup1.svg'; /* Картинка, коли кнопка затиснута */
+
+        // Коли кнопку НАТИСНУЛИ
+        startButton.addEventListener('mousedown', function () {
+            moodImage.src = pressedImage;
+        });
+
+        // Коли кнопку ВІДПУСТИЛИ
+        startButton.addEventListener('mouseup', function () {
+            moodImage.src = defaultImage;
+        });
+
+        // Якщо курсор УШОВ з кнопки
+        startButton.addEventListener('mouseleave', function () {
+            moodImage.src = defaultImage;
+        });
+    </script>
 
 </body>
+
 </html>

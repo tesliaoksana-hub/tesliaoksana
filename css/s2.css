@@ -1,0 +1,43 @@
+#s2 .inside {
+  min-height: 100vh;
+}
+
+#s2 .inside {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: row;
+  justify-content: flex-start;
+  flex-wrap: wrap;
+  align-items: flex-start;
+  gap: 30px 80px;
+
+}
+
+#s2 h3 {
+  font-size: 3.5rem;
+  text-transform: uppercase;
+  color: #27170A;
+  font-weight: 900;
+  margin: 0;
+  padding: 0;
+  margin-bottom: 40px;
+}
+
+#s2 p {
+  font-size: 1.5rem;
+  color: #27170A;
+  line-height: 1.2;
+  font-weight: 700;
+  margin: 0;
+  padding: 0;
+  max-width: 380px; 
+}
+#s2 .row {
+  display: flex;          /* ставить в ряд */
+  align-items: center;    /* вирівнює по вертикалі */
+  gap: 50px;              /* відступ між картинкою і текстом */
+  margin-bottom: 40px;    /* відступ між рядками */
+  width: 530pt;
+  width: calc(50% - 40px);
+  box-sizing: border-box;
+}
